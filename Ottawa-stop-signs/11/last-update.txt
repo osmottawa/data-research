@@ -1,0 +1,34 @@
+node update.js 11, run 2026-11-27 04:22 UTC
+
+=== Ward 11
+Beacon Hill-Cyrville
+City intersections in the ward: 491 (STOP 276, UNKNOWN 104, TRAFFICSIG 49, 4STOP 27, YIELD 21, RNDABOUT 8, PXO4 4, PXO11 1, PXO2 1)
+OSM data as of 2026-11-27T04:21:02Z from overpass-api.de
+OSM: 5414 road ways, 22363 nodes
+
+33 new signs, 16 existing nodes changed or flagged, 30 ways get a new node, 3 loose signs to place by hand
+  11/stop-signs-01.osm: 27 signs; Sumac St, Rothwell Dr, Whippoorwill Dr
+  11/stop-signs-02.osm: 25 signs; Meadowbrook Rd, Ambassador Ave, Michael St
+
+  added give_way: 7
+  added stop: 26
+  added stop=all: 4
+  all-way stop added on the junction node: 4
+  all-way stop in OSM, city says not all-way: left alone: 7
+  all-way stop mapped on every approach, checked: 13
+  all-way stop on the junction node, checked: 10
+  approach sign replaced by the junction node sign: flagged: 5
+  placeholder: no matching OSM junction: 2
+  placeholder: only 2 road legs at the junction: 1
+  sign on the through road flagged: 2
+  stop at signals flagged: 1
+  unmatched TRAFFICSIG: 2
+
+In the files as loose signs at the city's point, to place by hand:
+  STOP Elmridge Dr / Elmsmere Rd E  45.44328,-75.60027: only 2 road legs at the junction, OSM stop 9 m away
+  STOP Elmsmere Rd / Sumac St  45.44455,-75.60547: no matching OSM junction, OSM stop 6 m away
+  STOP Robin Cres / Wren Rd  45.45205,-75.61309: no matching OSM junction
+
+Not in the files, no matching OSM junction:
+  TRAFFICSIG 170 W Of Telesat Crt / Meadowbrook Rd  45.42594,-75.60485
+  TRAFFICSIG Ogilvie Rd / 190 E Of Elmridge Dr / 190 E Of Jasmine Cres N  45.44422,-75.59575
