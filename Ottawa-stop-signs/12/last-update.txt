@@ -1,0 +1,55 @@
+node update.js 12, run 2026-11-28 05:23 UTC
+
+=== Ward 12
+Rideau-Vanier
+City intersections in the ward: 598 (STOP 268, 4STOP 104, TRAFFICSIG 103, UNKNOWN 95, PXO4 8, YIELD 7, PXO2 5, RNDABOUT 3, null 2, PED 1, PXO10 1, PXO11 1)
+OSM data as of 2026-11-28T05:22:18Z from overpass-api.de
+OSM: 5253 road ways, 22746 nodes
+
+15 new signs, 74 existing nodes changed or flagged, 13 ways get a new node, 17 loose signs to place by hand
+  12/stop-signs-01.osm: 36 signs; Marier Ave, Laval St, Des Peres Blancs Ave
+  12/stop-signs-02.osm: 35 signs; York St, Byward Market, Nelson St
+  12/stop-signs-03.osm: 35 signs; Mann Ave, Charlotte St, Robinson Ave
+
+  added give_way: 2
+  added stop: 13
+  added stop=all: 24
+  all-way stop added on the junction node: 15
+  all-way stop in OSM, city says not all-way: left alone: 11
+  all-way stop mapped on every approach, checked: 27
+  all-way stop on the junction node, checked: 58
+  approach sign replaced by the junction node sign: flagged: 27
+  placeholder: no matching OSM junction: 17
+  sign on the through road flagged: 6
+  stop at signals flagged: 2
+  unmatched TRAFFICSIG: 9
+
+In the files as loose signs at the city's point, to place by hand:
+  STOP Cantin St / St. Denis St  45.44147,-75.65450: no matching OSM junction, OSM stop 2 m away
+  STOP Guigues Ave / Rose St / Michel Riel Priv  45.43418,-75.68772: no matching OSM junction
+  STOP Robinson Ave / Robinson Ave  45.41826,-75.66488: no matching OSM junction
+  STOP Myrand Ave / Patro St  45.43443,-75.68189: no matching OSM junction
+  4STOP Mann Ave / Range Rd  45.42232,-75.66922: no matching OSM junction, OSM stop 12 m away
+  STOP Colonel By Dr / N.D.H.Q.  45.42317,-75.68994: no matching OSM junction
+  STOP Lavergne St / Ste. Monique St  45.44309,-75.66571: no matching OSM junction, OSM stop 8 m away
+  STOP Lalemant St / Park St  45.43805,-75.66119: no matching OSM junction, OSM stop 5 m away
+  4STOP Lajoie St / Levis Ave  45.43569,-75.65921: no matching OSM junction, OSM stop 6 m away
+  YIELD Mackenzie King Br / Nicholas St  45.42459,-75.68865: no matching OSM junction, OSM stop 24 m away
+  4STOP Cyr Ave / Jeanne Mance St  45.43318,-75.66234: no matching OSM junction, OSM stop 11 m away
+  STOP Beechwood Ave / Hemlock Rd  45.44571,-75.66947: no matching OSM junction
+  STOP Transitway / Transitway / Transitway  45.41805,-75.67517: no matching OSM junction
+  YIELD Vanier Pky / Vanier Pky / Vanier Pky  45.43798,-75.67697: no matching OSM junction
+  YIELD Laurier Ave E  45.42361,-75.68687: no matching OSM junction
+  STOP Waller St S  45.42348,-75.68643: no matching OSM junction
+  4STOP Charlotte St / Tormey St  45.43327,-75.67702: no matching OSM junction
+
+Not in the files, no matching OSM junction:
+  TRAFFICSIG George St / 26 W Of Byward Market / Freiman Mall  45.42685,-75.69236
+  TRAFFICSIG Sussex Dr / 151 S Of King Edward Ave  45.43737,-75.69725
+  TRAFFICSIG Rideau St / William St  45.42646,-75.69108
+  TRAFFICSIG Colonel By Dr / Ottawa Univ. Ped. Xing  45.42043,-75.68309
+  TRAFFICSIG Laurier Ave / 89 E Of Waller St  45.42419,-75.68563
+  TRAFFICSIG St. Patrick St / 36 W Of Mackenzie Ave  45.42892,-75.69738
+  TRAFFICSIG King Edward Ave / St. Andrew St  45.43378,-75.69018
+  TRAFFICSIG Mackenzie Ave / 205 N Of Rideau St  45.42675,-75.69541
+  TRAFFICSIG Mackenzie King Bridge / 242 W Of Nicholas St / N.D.H.Q. / Rideau Centre  45.42390,-75.69019

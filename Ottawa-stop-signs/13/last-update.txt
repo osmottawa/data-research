@@ -1,0 +1,46 @@
+node update.js 13, run 2026-11-28 17:41 UTC
+
+=== Ward 13
+Rideau-Rockcliffe
+City intersections in the ward: 726 (UNKNOWN 279, STOP 271, 4STOP 72, YIELD 45, TRAFFICSIG 38, RNDABOUT 12, null 3, PXO4 3, PXO2 2, PXO11 1)
+OSM data as of 2026-11-28T17:39:35Z from overpass-api.de
+OSM: 8312 road ways, 35872 nodes
+
+74 new signs, 43 existing nodes changed or flagged, 67 ways get a new node, 12 loose signs to place by hand
+  13/stop-signs-01.osm: 44 signs; Mikinak Rd, Hemlock Rd, Moses Tennisco St
+  13/stop-signs-02.osm: 42 signs; Cloverdale Rd, Crichton St, Manor Ave
+  13/stop-signs-03.osm: 43 signs; Borealis Cres, Acacia Ave, Maple Lane
+
+  added give_way: 13
+  added stop: 61
+  added stop=all: 1
+  all-way stop added on the junction node: 8
+  all-way stop in OSM, city says not all-way: left alone: 8
+  all-way stop mapped on every approach, checked: 20
+  all-way stop on the junction node, checked: 44
+  approach sign replaced by the junction node sign: flagged: 11
+  direction flipped: 1
+  placeholder: no matching OSM junction: 12
+  retagged give_way -> stop: 2
+  retagged stop -> give_way: 3
+  sign on the through road flagged: 15
+  stop at signals flagged: 2
+  unmatched TRAFFICSIG: 2
+
+In the files as loose signs at the city's point, to place by hand:
+  STOP Arundel Ave / Kilbarry Cres E  45.45471,-75.65668: no matching OSM junction, OSM stop 7 m away
+  STOP Drouin Ave / West Presland Rd  45.42255,-75.66233: no matching OSM junction
+  STOP Buena Vista Rd / Cloverdale Rd / Old Prospect Rd  45.45093,-75.67417: no matching OSM junction, OSM stop 12 m away
+  STOP Kristin Way / Rockledge Rd  45.44363,-75.64355: no matching OSM junction
+  STOP Aviation Pky / Hemlock Priv  45.45071,-75.64676: no matching OSM junction
+  STOP Mutual St / St. Laurent Blvd  45.43336,-75.64248: no matching OSM junction, OSM stop 18 m away
+  STOP Manor Ave / Park Rd  45.44948,-75.68134: no matching OSM junction, OSM stop 5 m away
+  YIELD Sir George-Etienne Cartier Pky / Aviation/Sir George-Etienne Cartier Pky Wb Off Ramp / Aviation/Sir George-Etienne Cartier Pky Eb On Ramp  45.45716,-75.63986: no matching OSM junction
+  STOP Avro Cir / Chene Way  45.44859,-75.63652: no matching OSM junction, OSM stop 12 m away
+  STOP Mikinak Rd / Vedette Way  45.45093,-75.63697: no matching OSM junction
+  STOP Mikinak Rd / Moses Tennisco St / Squadron Cres  45.45161,-75.62970: no matching OSM junction
+  STOP Hemlock Rd / Codd'S Rd  45.45307,-75.63413: no matching OSM junction
+
+Not in the files, no matching OSM junction:
+  TRAFFICSIG Donald St / 48 E  Paul Emile Lamarche  45.42831,-75.64878
+  TRAFFICSIG Montreal Rd / Montfort Hospital  45.44398,-75.63813
