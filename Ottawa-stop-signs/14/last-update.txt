@@ -1,0 +1,50 @@
+node update.js 14, run 2026-11-28 19:28 UTC
+
+=== Ward 14
+Somerset
+City intersections in the ward: 429 (STOP 176, TRAFFICSIG 146, null 42, 4STOP 29, UNKNOWN 27, YIELD 4, PXO2 4, PXO4 1)
+OSM data as of 2026-11-28T19:27:29Z from overpass-api.de
+OSM: 5147 road ways, 21417 nodes
+
+13 new signs, 17 existing nodes changed or flagged, 13 ways get a new node, 10 loose signs to place by hand
+  14/stop-signs-01.osm: 40 signs; Frank St, Lisgar St, Robert St
+
+  added give_way: 1
+  added stop: 12
+  added stop=all: 4
+  all-way stop added on the junction node: 1
+  all-way stop in OSM, city says not all-way: left alone: 7
+  all-way stop mapped on every approach, checked: 10
+  all-way stop on the junction node, checked: 16
+  approach sign replaced by the junction node sign: flagged: 1
+  placeholder: no matching OSM junction: 7
+  placeholder: only 2 road legs at the junction: 3
+  removed stop=all: 2
+  retagged stop -> give_way: 1
+  sign on the through road flagged: 4
+  stop at signals flagged: 4
+  unmatched TRAFFICSIG: 10
+
+In the files as loose signs at the city's point, to place by hand:
+  STOP Adeline St / Preston St  45.39865,-75.70833: only 2 road legs at the junction, OSM stop 11 m away
+  STOP James St / Kent St  45.41252,-75.69686: no matching OSM junction
+  STOP Bronson Ave / Florence St  45.40870,-75.70414: no matching OSM junction
+  STOP James St / Bank St  45.41341,-75.69466: no matching OSM junction
+  4STOP Highway 417 / Hwy 417 Rochest Ic121br51  45.40278,-75.71081: no matching OSM junction, OSM stop 24 m away
+  STOP Commissioner St / Wellington St  45.41643,-75.70998: only 2 road legs at the junction
+  STOP Albert St / Brickhill St  45.41441,-75.71008: only 2 road legs at the junction
+  4STOP Balsam St / Preston St  45.40530,-75.71234: no matching OSM junction, OSM stop 10 m away
+  STOP Elgin St / Lisgar St  45.41921,-75.69142: no matching OSM junction
+  STOP Lorne Ave / Primrose Ave  45.41153,-75.71071: no matching OSM junction
+
+Not in the files, no matching OSM junction:
+  TRAFFICSIG O'Connor St / Sparks St  45.42200,-75.69936
+  TRAFFICSIG Metcalfe St / Sparks St  45.42285,-75.69741
+  TRAFFICSIG Elgin St / Sparks St W  45.42359,-75.69571
+  TRAFFICSIG Bank St / Sparks St  45.42116,-75.70134
+  TRAFFICSIG Elgin St / Sparks St E  45.42388,-75.69485
+  TRAFFICSIG Lyon St / Wellington St  45.42001,-75.70606
+  TRAFFICSIG James St / Lyon St N    45.41166,-75.69897
+  TRAFFICSIG Lyon St N / Sparks St E  45.41941,-75.70539
+  TRAFFICSIG Carling Ave / 130m West Of Preston St  45.39704,-75.70906
+  TRAFFICSIG Albert St / 105m S Of Commissioner St  45.41512,-75.70955
