@@ -28,9 +28,10 @@ const path = require("path");
 const FOTOSHI = "https://api.fotoshi.com/v1/data";
 const OVERPASS = [
   "https://overpass-api.de/api/interpreter",
-  "https://overpass.openstreetmap.fr/api/interpreter",
-  "https://overpass.private.coffee/api/interpreter",
+  "https://z.overpass-api.de/api/interpreter",
+  "https://lz4.overpass-api.de/api/interpreter",
 ];
+const OVERPASS_TRIES = 8; // waits 15, 30, 60, then 120 s between tries: about 10 minutes in all
 const MAX_OSM_AGE = 48; // hours; some Overpass mirrors lag months behind, their data is refused
 const BBOX = { south: 44.95, west: -76.4, north: 45.65, east: -75.2 }; // Ottawa and Gatineau with some margin
 const PHOTOS = 5; // photos in a tag at most, newest first; the rest are only listed in processed.json
@@ -60,7 +61,7 @@ class OutOfAllowance extends Error {}
 async function askFotoshi(url, key) {
   for (;;) {
     const res = await fetch(url, {
-      headers: { Authorization: `Bearer ${key}`, "User-Agent": "BikeOttawa data-research" },
+      headers: { Authorization: `Bearer ${key}`, "User-Agent": "BikeOttawa-data-research/1.0" },
       signal: AbortSignal.timeout(60000),
     });
     if (res.status === 429) {
@@ -147,13 +148,18 @@ async function fetchFeatures(key, user, start, since) {
 // --- OSM -------------------------------------------------------------------------------------------------
 
 async function overpass(query) {
-  for (let attempt = 0; attempt < 2 * OVERPASS.length; attempt++) {
+  for (let attempt = 0; attempt < OVERPASS_TRIES; attempt++) {
     const url = OVERPASS[attempt % OVERPASS.length];
+    if (attempt) {
+      const wait = Math.min(15 * 2 ** (attempt - 1), 120);
+      console.log(`  retrying in ${wait} s`);
+      await sleep(wait * 1000);
+    }
     try {
       const res = await fetch(url, {
         method: "POST",
         body: new URLSearchParams({ data: query }),
-        headers: { "User-Agent": "BikeOttawa data-research" },
+        headers: { "User-Agent": "BikeOttawa-data-research/1.0" },
         signal: AbortSignal.timeout(180000),
       });
       if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);

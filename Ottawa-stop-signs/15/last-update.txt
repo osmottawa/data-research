@@ -1,0 +1,56 @@
+node update.js 15, run 2026-12-04 03:15 UTC
+
+=== Ward 15
+Kitchissippi
+City intersections in the ward: 696 (STOP 388, 4STOP 90, UNKNOWN 83, TRAFFICSIG 70, YIELD 27, null 24, RNDABOUT 4, PXO4 3, PXO10 2, PXO3 2, PXO2 2, PXO11 1)
+OSM data as of 2026-12-04T03:13:38Z from overpass-api.de
+OSM: 4568 road ways, 20165 nodes
+
+36 new signs, 67 existing nodes changed or flagged, 33 ways get a new node, 19 loose signs to place by hand
+  15/stop-signs-01.osm: 42 signs; Colombine Drwy, Transitway, Goldenrod Drwy
+  15/stop-signs-02.osm: 38 signs; Transitway, Royal Ave, Lanark Ave
+  15/stop-signs-03.osm: 42 signs; Sherwood Dr, Currell Ave, Tweedsmuir Ave
+
+  added give_way: 4
+  added stop: 32
+  added stop=all: 8
+  all-way stop added on the junction node: 11
+  all-way stop in OSM, city says not all-way: left alone: 7
+  all-way stop mapped on every approach, checked: 26
+  all-way stop on the junction node, checked: 51
+  approach sign replaced by the junction node sign: flagged: 18
+  placeholder: no matching OSM junction: 16
+  placeholder: only 2 road legs at the junction: 3
+  removed stop=all: 2
+  retagged give_way -> stop: 4
+  retagged stop -> give_way: 2
+  sign on the through road flagged: 14
+  stop at signals flagged: 8
+  unmatched TRAFFICSIG: 4
+
+In the files as loose signs at the city's point, to place by hand:
+  YIELD Transitway / Yarrow St  45.40431,-75.73529: only 2 road legs at the junction, OSM stop 28 m away
+  4STOP Fairmont Ave / Kenilworth St  45.39665,-75.71873: no matching OSM junction, OSM stop 7 m away
+  STOP Sebring Ave / Parkview Rd  45.38678,-75.73939: only 2 road legs at the junction
+  STOP Cowley Ave / Pontiac St  45.40540,-75.74633: no matching OSM junction, OSM stop 10 m away
+  STOP Premier Ave E / Remic Ave  45.39843,-75.74804: no matching OSM junction
+  STOP Westmount Ave / Beverley Ave  45.39855,-75.72522: no matching OSM junction
+  YIELD Hwy 417 Is.Park Ic123r62 / Island Park Dr  45.38984,-75.73696: no matching OSM junction
+  YIELD Carling Ave / Hwy 417 Carling Ic124r67  45.38511,-75.73977: no matching OSM junction
+  STOP Goldenrod St / Yarrow St  45.40351,-75.73803: only 2 road legs at the junction, OSM stop 8 m away
+  STOP Carleton Ave / Pontiac St  45.40567,-75.74542: no matching OSM junction, OSM stop 13 m away
+  YIELD Island Park Dr / Turn Lane  45.40213,-75.75104: no matching OSM junction
+  4STOP Kenilworth St / Sherwood Dr  45.39671,-75.71852: no matching OSM junction, OSM stop 8 m away
+  STOP Transitway / Transitway  45.39674,-75.75176: no matching OSM junction, OSM stop 17 m away
+  STOP Parkdale Ave / Sherwood Dr  45.39595,-75.72619: no matching OSM junction
+  YIELD Transitway / Transitway / Transitway  45.39654,-75.75279: no matching OSM junction
+  STOP Transitway / Transitway / Transitway  45.40366,-75.73600: no matching OSM junction
+  STOP Transitway / Transitway / Transitway  45.39571,-75.75416: no matching OSM junction
+  STOP Colombine Drwy / Sir Frederick Banting Drwy  45.40670,-75.74227: no matching OSM junction, OSM stop 7 m away
+  YIELD Sir John A. Macdonald Pky / Ottawa River Pky Onr-Eb  45.41072,-75.73323: no matching OSM junction
+
+Not in the files, no matching OSM junction:
+  TRAFFICSIG Hintonburg Pl / Hintonburg Pl  45.40794,-75.72062
+  TRAFFICSIG Roosevelt Ave / Richmond Rd  45.39058,-75.75699
+  TRAFFICSIG West Transitway / 5m West Of Sir Frederick Banting Drwy  45.40183,-75.73952
+  TRAFFICSIG Kitchissippi / Sir John A. Macdonald Pky  45.39696,-75.76115
